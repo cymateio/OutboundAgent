@@ -1,0 +1,56 @@
+segments:
+  - name: lead_gen_agency
+    label: "Lead-gen agency"
+    description: "Agencies whose core service is running cold outreach for B2B clients. The most painful per-inbox pricing victims — they're running 50-500 mailboxes."
+    filters:
+      titles: ["Founder", "CEO", "Managing Partner", "Head of Operations", "COO"]
+      industries: ["Marketing & Advertising", "Outsourcing", "Lead Generation"]
+      headcount_min: 2
+      headcount_max: 50
+      geos: ["United States", "Canada", "United Kingdom", "Australia"]
+      keywords: ["cold email", "lead generation", "outbound", "appointment setting"]
+    pain_hook: "Running 30+ mailboxes per client across multiple tools means a five-figure monthly bill on inbox subscriptions alone — Smartlead flat-rates the whole thing and adds white-label sub-accounts so each client gets their own dashboard."
+
+  - name: b2b_saas_sdr
+    label: "B2B SaaS SDR team"
+    description: "In-house SDR / outbound team at a Series A-C B2B SaaS company. Sending 5k-50k cold emails a month, deliverability-aware, frustrated by inbox-pricing gotchas."
+    filters:
+      titles: ["Head of Sales", "VP Sales", "Director of Sales Development", "Head of SDR", "Sales Operations Manager"]
+      industries: ["Computer Software", "SaaS", "Information Technology"]
+      headcount_min: 20
+      headcount_max: 500
+      geos: ["United States", "Canada", "United Kingdom"]
+    pain_hook: "Your SDR team is hitting deliverability ceilings with 5 inboxes — Smartlead's unlimited inboxes + AI warmup is what gets you past 50k sends a month without burning your primary domain."
+
+  - name: founder_led_sales
+    label: "Founder-led sales at early-stage B2B"
+    description: "Founders/CEOs at seed-Series A B2B startups doing their own outbound before hiring an SDR. Cost-sensitive, technical, want full control."
+    filters:
+      titles: ["Founder", "CEO", "Co-Founder", "Founding Engineer"]
+      industries: ["Computer Software", "SaaS"]
+      headcount_min: 2
+      headcount_max: 20
+      geos: ["United States", "Canada", "United Kingdom"]
+    pain_hook: "You shouldn't be paying $500/mo to send 200 emails a day — Smartlead's flat pricing means you can run 20 mailboxes for less than what Instantly charges for 5."
+
+  - name: recruiting_agency
+    label: "Recruiting / staffing agency"
+    description: "External recruiters running candidate outreach. High-volume senders, deliverability-sensitive, often running campaigns per role."
+    filters:
+      titles: ["Founder", "Managing Director", "Head of Talent", "Recruitment Director"]
+      industries: ["Staffing & Recruiting", "Executive Search"]
+      headcount_min: 2
+      headcount_max: 100
+      geos: ["United States", "Canada", "United Kingdom"]
+    pain_hook: "Sending the same outreach template to 500 candidates per role lands in spam fast — Smartlead's warmup + master inbox lets you keep up the volume without losing the reply rate."
+
+  - name: outbound_as_a_service_agency
+    label: "Marketing agency adding outbound-as-a-service"
+    description: "Marketing/SEO agencies expanding into outbound services. New to cold email, sensitive to learning curve, want white-label to brand it as their own."
+    filters:
+      titles: ["Founder", "CEO", "Head of Growth", "Director of Marketing"]
+      industries: ["Marketing & Advertising", "Digital Marketing"]
+      headcount_min: 5
+      headcount_max: 100
+      geos: ["United States", "Canada", "United Kingdom", "Australia"]
+    pain_hook: "Offering outbound to clients means you need a tool you can resell — Smartlead's white-label dashboard lets you brand it as your own product and charge a margin on top, not just resell someone else's logo."
