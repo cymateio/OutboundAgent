@@ -13,7 +13,7 @@ A useful ICP has three properties:
 - **Industries** — use LinkedIn industry taxonomy. 1-3 industries per segment.
 - **Headcount range** — narrow it. "10-50" is much better than "10-10000."
 - **Geography** — start with one core market (usually US), expand later. Multi-geo campaigns mix poorly because pain hooks differ by region.
-- **Technology / signals (when available)** — "uses Salesforce", "uses Instantly", recent funding round, recent hire of a specific role.
+- **Technology / signals (when available)** — "uses Salesforce", "uses a per-inbox cold-email tool", recent funding round, recent hire of a specific role.
 
 ## When proposing new segments
 - Look at the product's value props and competitors. The best ICPs are people who *just outgrew* a competitor.

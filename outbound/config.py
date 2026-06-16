@@ -30,8 +30,6 @@ class Settings(BaseModel):
     health_score_threshold: float = 0.6
     classifier_confidence_threshold: float = 0.85
 
-    ai_ark_mcp_url: str = ""
-
     copy_model: str = "claude-opus-4-7"
     classifier_model: str = "claude-haiku-4-5-20251001"
     responder_model: str = "claude-opus-4-7"
@@ -57,7 +55,6 @@ def get_settings() -> Settings:
         max_emails_per_day_per_inbox=int(os.getenv("MAX_EMAILS_PER_DAY_PER_INBOX", "30")),
         health_score_threshold=float(os.getenv("HEALTH_SCORE_THRESHOLD", "0.6")),
         classifier_confidence_threshold=float(os.getenv("CLASSIFIER_CONFIDENCE_THRESHOLD", "0.85")),
-        ai_ark_mcp_url=os.getenv("AI_ARK_MCP_URL", ""),
     )
 
 

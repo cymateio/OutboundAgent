@@ -13,9 +13,10 @@
 ~20% off when billed annually.
 
 ## Anchor framing for prospects
-- 1 inbox: Instantly $37/mo vs Smartlead $94 — they're cheaper.
-- 5 inboxes: Instantly $185/mo vs Smartlead $94 — Smartlead is half.
-- 30 inboxes: Instantly $1,110/mo vs Smartlead $94 — Smartlead is ~12x cheaper.
-- 100 inboxes (agency scale): Instantly $3,700/mo vs Smartlead $174 — Smartlead is ~20x cheaper.
+Typical per-inbox tools charge ~$37 per inbox/mo. Run the math at scale:
+- 1 inbox: ~$37/mo per-inbox vs Smartlead $94 — they're cheaper.
+- 5 inboxes: ~$185/mo per-inbox vs Smartlead $94 — Smartlead is half.
+- 30 inboxes: ~$1,110/mo per-inbox vs Smartlead $94 — Smartlead is ~12x cheaper.
+- 100 inboxes (agency scale): ~$3,700/mo per-inbox vs Smartlead $174 — Smartlead is ~20x cheaper.
 
 The pricing pitch isn't "we're cheap" — it's "we don't tax you for scaling."

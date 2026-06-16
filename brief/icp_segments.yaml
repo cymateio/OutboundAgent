@@ -31,7 +31,7 @@ segments:
       headcount_min: 2
       headcount_max: 20
       geos: ["United States", "Canada", "United Kingdom"]
-    pain_hook: "You shouldn't be paying $500/mo to send 200 emails a day — Smartlead's flat pricing means you can run 20 mailboxes for less than what Instantly charges for 5."
+    pain_hook: "You shouldn't be paying $500/mo to send 200 emails a day — Smartlead's flat pricing means you can run 20 mailboxes for less than per-inbox tools charge for 5."
 
   - name: recruiting_agency
     label: "Recruiting / staffing agency"

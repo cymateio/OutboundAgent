@@ -82,5 +82,5 @@ You will be asked to return structured output with:
 - `category`: one of the categories above (lowercase)
 - `confidence`: float 0.0-1.0
 - `reasoning`: one short sentence explaining the call (for human review on low-confidence cases)
-- `mentioned_objection`: if category is `objection`, the closest matching objection title from the brief's objections file (e.g., "Too expensive", "We already use Instantly"). Null otherwise.
+- `mentioned_objection`: if category is `objection`, the closest matching objection title from the brief's objections file (e.g., "Too expensive", "We already use another cold-email tool"). Null otherwise.
 - `mentioned_product_question`: if category is `question`, the specific product question being asked. Null otherwise.

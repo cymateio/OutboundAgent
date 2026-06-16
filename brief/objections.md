@@ -1,7 +1,7 @@
 # Common Objections + Responses
 
-## "We already use Instantly / Lemlist / Apollo"
-Smartlead is built for the moment you outgrow per-inbox pricing. Most teams that switch are running 10+ mailboxes — at that scale, Instantly is $250-500/mo just on inbox seats; Smartlead is $94 flat. Migration is one CSV export. Worth a 20-min look at your numbers.
+## "We already use another cold-email tool"
+Smartlead is built for the moment you outgrow per-inbox pricing. Most teams that switch are running 10+ mailboxes — at that scale, per-inbox tools run $250-500/mo just on inbox seats; Smartlead is $94 flat. Migration is one CSV export. Worth a 20-min look at your numbers.
 
 ## "Too expensive"
 Smartlead is almost always cheaper at scale, not more expensive. If you're sending from 3+ mailboxes, the math flips: $94/mo flat vs $25-50/mailbox elsewhere. If you're sending from 1 inbox, you're probably right that price isn't your bottleneck — what is?

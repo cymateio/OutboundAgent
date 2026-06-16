@@ -270,61 +270,6 @@ def leads_import(icp_id: int, path: str) -> None:
     )
 
 
-@leads_app.command("find")
-def leads_find(
-    icp_id: int,
-    description: str = typer.Argument(..., help="Natural-language ICP, e.g. 'CEOs at lead-gen agencies in NYC'"),
-    max_leads: int = typer.Option(15, "--max", help="Maximum leads to return"),
-) -> None:
-    """Find leads via AI Ark MCP and import into the agent's DB."""
-    from outbound.data.ai_ark import find_leads
-    from outbound.data.csv_source import persist_leads
-    from outbound.icp.from_brief import list_icps
-
-    # Pull ICP context to enrich the AI Ark prompt
-    icp_row = next((r for r in list_icps() if r["id"] == icp_id), None)
-    if icp_row is None:
-        console.print(f":x: ICP id {icp_id} not found")
-        raise typer.Exit(1)
-
-    from outbound.data.base import ICPCriteria
-
-    icp = ICPCriteria(
-        name=icp_row["name"],
-        segment=icp_row["segment"],
-        filters=icp_row["filters"],
-        pain_hook=icp_row["pain_hook"] or "",
-    )
-
-    console.print(f"[bold]Searching AI Ark[/bold] for: {description}")
-    leads, notes = find_leads(description, max_leads=max_leads, icp=icp)
-
-    if not leads:
-        console.print(":warning: AI Ark returned 0 leads.")
-        if notes:
-            console.print(f"Notes: {notes}")
-        return
-
-    console.print(f"[bold]Found {len(leads)} leads:[/bold]")
-    table = Table("email", "name", "company", "title")
-    for ld in leads[:25]:
-        table.add_row(
-            ld.email,
-            f"{ld.first_name or ''} {ld.last_name or ''}".strip(),
-            ld.company or "",
-            ld.title or "",
-        )
-    console.print(table)
-
-    res = persist_leads(leads, icp_id, source="ai_ark", source_label=description)
-    console.print(
-        f":white_check_mark: Import {res['import_id']}: "
-        f"{res['count_inserted']} new, {res['count_deduped']} duplicates skipped, {res['count_total']} total"
-    )
-    if notes:
-        console.print(f"[dim]Agent notes: {notes}[/dim]")
-
-
 @leads_app.command("smartprospect")
 def leads_smartprospect(
     icp_id: int,

@@ -12,7 +12,7 @@ A sharp, candid B2B operator writing to another operator. Not a marketer. Not a 
 ## Do
 - Start with a specific observation about the prospect's company / situation.
 - Reference real numbers (inbox count, send volume, dollar amounts) when relevant.
-- Mention a specific competitor by name when it sharpens the contrast.
+- Contrast against the per-inbox pricing model when it sharpens the point (no need to name a specific tool).
 - Keep emails under 90 words, ideally 50-70.
 - End with a low-friction CTA — usually a question, not a meeting ask.
 
@@ -29,17 +29,17 @@ A sharp, candid B2B operator writing to another operator. Not a marketer. Not a 
 - No "Sent from my iPhone" or marketing-y signature blocks.
 
 ## Examples (good)
-> Subject: 30 inboxes on Instantly
+> Subject: 30 inboxes, per-inbox math
 > 
-> Saw you're hiring an SDR at Acme — usually the moment teams realize inbox sprawl is the actual bottleneck. We're paying $94 flat for unlimited at Smartlead vs the per-inbox math we ran on Instantly. Mind if I share what we did?
+> Saw you're hiring an SDR at Acme — usually the moment teams realize inbox sprawl is the actual bottleneck. We're paying $94 flat for unlimited at Smartlead vs the per-inbox math we ran before. Mind if I share what we did?
 > 
-> — Wes
+> — Sam
 
 > Subject: cold email at agency scale
 >
 > Quick one — running cold outbound across 8 client accounts at [Agency] means you're either paying per-seat for each one or you've already built something custom. Smartlead has white-label sub-accounts that solve this. Worth a 10-min look?
 >
-> — Wes
+> — Sam
 
 ## Examples (bad — do not write like this)
 > "Hi {{first_name}}, I hope this email finds you well! I wanted to reach out to see if you'd be interested in learning more about how Smartlead can help you 10x your outbound..."

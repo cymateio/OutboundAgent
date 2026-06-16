@@ -1,7 +1,7 @@
 # Value Props (ranked)
 
 ## 1. Unlimited sending mailboxes at a flat price
-Every paid plan includes unlimited inbox connections. Competitors charge $25-50 per mailbox per month, which makes 30-inbox setups cost $750-1500/mo on Instantly or Lemlist versus a flat $94-174/mo on Smartlead. This is the single biggest lever for teams scaling past 3 inboxes.
+Every paid plan includes unlimited inbox connections. Competitors charge $25-50 per mailbox per month, which makes 30-inbox setups cost $750-1500/mo on per-inbox tools versus a flat $94-174/mo on Smartlead. This is the single biggest lever for teams scaling past 3 inboxes.
 
 ## 2. Master Inbox — one place to reply across all sending mailboxes
 Every reply across every connected mailbox flows into one unified inbox. SDR teams stop tab-juggling 30 Gmail windows. Reply faster, never miss a hot lead, audit conversations in one place.

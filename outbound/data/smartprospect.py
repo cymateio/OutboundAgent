@@ -2,7 +2,7 @@
 
 Wraps the `/search-email-leads/search-contacts` and `.../find-emails` endpoints
 on `prospect-api.smartlead.ai`. Implements the same Lead-yielding contract as
-the CSV and AI Ark sources so the CLI / campaign builder stay swappable.
+the CSV source so the CLI / campaign builder stay swappable.
 """
 
 from __future__ import annotations
@@ -174,7 +174,7 @@ def find_leads(
     max_leads: int = 25,
     enrich_missing_emails: bool = True,
 ) -> tuple[list[Lead], str]:
-    """Sync wrapper. Returns (leads, notes) — matches the AI Ark contract."""
+    """Sync wrapper. Returns (leads, notes) — matches the CSV source contract."""
     return asyncio.run(
         _search_async(
             icp,

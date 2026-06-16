@@ -31,6 +31,6 @@ def test_objection_with_mention() -> None:
         category="objection",
         confidence=0.88,
         reasoning="They named the competitor.",
-        mentioned_objection="We already use Instantly",
+        mentioned_objection="We already use another cold-email tool",
     )
-    assert c.mentioned_objection == "We already use Instantly"
+    assert c.mentioned_objection == "We already use another cold-email tool"

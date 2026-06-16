@@ -17,7 +17,7 @@ Smartlead is a B2B cold-outreach platform purpose-built for sending at scale whi
 - Marketing agencies offering outbound-as-a-service
 
 ## Why we're writing now
-Because operators are realizing per-inbox pricing is a tax on growth. The same campaign that costs $2k/mo on Instantly costs ~$100/mo on Smartlead. Senders who used to run 3 inboxes are now running 30 to keep deliverability healthy — and the per-inbox model breaks at that scale.
+Because operators are realizing per-inbox pricing is a tax on growth. The same campaign that costs $2k/mo on per-inbox tools costs ~$100/mo on Smartlead. Senders who used to run 3 inboxes are now running 30 to keep deliverability healthy — and the per-inbox model breaks at that scale.
 
 ## Proof points
 - Used by 31,000+ outbound teams

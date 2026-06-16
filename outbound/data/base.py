@@ -23,7 +23,7 @@ class ICPCriteria:
 
 
 class LeadSource(Protocol):
-    """Pluggable lead source. v1: CSVLeadSource. Future: SmartProspect, Apollo."""
+    """Pluggable lead source. Implemented: CSVLeadSource, SmartProspect."""
 
     name: str
 
